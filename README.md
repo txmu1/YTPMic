@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/icon.png" width="128" alt="YTPMic">
+<img src="docs/logo-white.png" width="128" alt="YTPMic">
 
 # YTPMic
 
