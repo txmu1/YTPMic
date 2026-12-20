@@ -2,69 +2,96 @@
 
 <img src="docs/logo-white.png" width="128" alt="YTPMic">
 
-**Живые YTP-эффекты для микрофона: реверс, заикание, громкий микрофон, автотюн, хаос и саундборд прямо в Discord и играх.**
+**Live YTP microphone effects for Discord and games. Reverse, stutter, loud mic, autotune, chaos, and a built-in soundboard.**
 
-Один `.exe`, без Python и установки · Windows 10/11 · 9 языков
+Single `.exe` · No Python or installation required · Windows 10/11 · 9 languages
 
-[Скачать](../../releases/latest) · [Telegram](https://t.me/TamuiSokolov) · [Discord](https://discord.com/users/897960977553825852)
+[**Download Latest Release**](../../releases/latest) · [Telegram](https://t.me/TamuiSokolov) · [Discord](https://discord.com/users/897960977553825852)
 
 </div>
 
-![Эффекты](docs/screenshots/effects.png)
+![YTPMic Effects](docs/screenshots/effects.png)
 
-## Что умеет
+## Features
 
-- **12 эффектов на клавишах.** Держишь клавишу — эффект звучит. Клавиши работают и в других окнах (в игре, в Discord), обычные нажатия не блокируются.
-- **Свои клавиши.** Любая клавиша клавиатуры или кнопка мыши (средняя и боковые). Режим «Держать» или «Переключать».
-- **Громкий микрофон.** Дешёвый микрофон на полной громкости: хрип и перегруз без баса. Громкость меняется отдельно и не ломает звук.
-- **Хаос.** Пока держишь клавишу, в случайном порядке идут реверс, заикание и торможение пластинки. Темп и «безумие» настраиваются.
-- **Автотюн.** Тональность выбираешь сам или жмёшь «Авто», и программа подберёт её по голосу.
-- **Саундборд.** WAV, MP3, OGG и FLAC до 60 секунд, плейлисты, пауза, перестановка звуков перетаскиванием, своя клавиша и громкость у каждого звука. Можно глушить микрофон, пока играет звук.
-- **Слышать себя.** Второй выход в наушники со своей громкостью, включается прямо в эфире.
-- **Сейвы.** Настройки сохраняются сами, наборы эффектов можно хранить под своими именами.
-- **9 языков:** русский, English, українська, Deutsch, español, français, polski, português, Türkçe.
+- **12 Hotkey Effects.** Hold a key to activate an effect. Hotkeys work globally, even when other windows are focused, including games and Discord. Normal keyboard input is never blocked.
+- **Custom Key Bindings.** Assign any keyboard key or mouse button, including the middle and side buttons. Supports both Hold and Toggle modes.
+- **Loud Mic.** Turn even a cheap microphone into a loud, heavily distorted, overdriven mic without adding bass. Independent volume control lets you adjust the output level.
+- **Chaos Mode.** Randomly switches between reverse, stutter, and vinyl slowdown while the assigned key is held. Customize the speed and intensity.
+- **Autotune.** Select a musical key manually or use Auto mode to detect the key from your voice.
+- **Built-in Soundboard.** Play WAV, MP3, OGG, and FLAC files up to 60 seconds long. Create playlists, pause playback, reorder sounds with drag and drop, assign individual hotkeys, and adjust each sound's volume. You can also mute your microphone during soundboard playback.
+- **Mic Monitoring.** Hear your own voice through a second audio output with independent volume control. Can be enabled while streaming.
+- **Presets & Settings.** Settings are saved automatically. Create and manage named presets for different effect configurations.
+- **9 Languages.** English, Russian, Ukrainian, German, Spanish, French, Polish, Portuguese, and Turkish.
 
-| Клавиша | Эффект | Клавиша | Эффект |
-|---|---|---|---|
-| F1 | Реверс фрагмента | F7 | Автотюн |
-| F2 | Заикание | F8 | Цензура |
-| F3 | Громкий микрофон | F9 | Робот |
-| F4 | Случайный тон фрагмента | F10 | Рация |
-| F5 | Торможение пластинки | F11 | Демон |
-| F6 | Реверберация | F12 | Хаос |
+### Default Hotkeys
 
-## Как подключить к Discord
+| Key | Effect | Key | Effect |
+|:---:|---|:---:|---|
+| F1 | Reverse Clip | F7 | Autotune |
+| F2 | Stutter | F8 | Censor |
+| F3 | Loud Mic | F9 | Robot |
+| F4 | Random Pitch Shift | F10 | Radio |
+| F5 | Vinyl Slowdown | F11 | Demon |
+| F6 | Reverb | F12 | Chaos |
 
-1. Установи бесплатный [VB-CABLE](https://vb-audio.com/Cable/) и перезагрузи ПК.
-2. Скачай `YTPMic-x.y.z.zip` из [Releases](../../releases/latest), распакуй и запусти `YTPMic.exe`.
-3. Вкладка «Устройства»: микрофон — твой микрофон, выход в эфир — **CABLE Input**.
-4. Discord → Настройки → Голос и видео → Устройство ввода: **CABLE Output**.
-5. Если Discord обрезает эффекты, выключи в нём шумоподавление.
-6. Нажми «Старт» внизу справа.
+## Discord Setup
 
-> Программа без цифровой подписи, поэтому Windows может показать «Система Windows защитила ваш компьютер». Нажми «Подробнее», потом «Выполнить в любом случае».
+1. Download and install the free [VB-CABLE](https://vb-audio.com/Cable/), then restart your PC.
+2. Download `YTPMic-x.y.z.zip` from [Releases](../../releases/latest).
+3. Extract the archive and launch `YTPMic.exe`.
+4. Open the **Devices** tab:
+   - **Microphone Input:** Select your actual microphone.
+   - **Streaming Output:** Select `CABLE Input`.
+5. In Discord, open Settings → Voice & Video:
+   - Set **Input Device** to `CABLE Output`.
+6. If Discord suppresses or removes your effects, disable its noise suppression.
+7. Click **Start** in the bottom-right corner of YTPMic.
 
-<p>
-<img src="docs/screenshots/soundboard.png" width="49%" alt="Саундборд">
-<img src="docs/screenshots/about.png" width="49%" alt="О программе">
+> **Windows SmartScreen Notice:** YTPMic is currently unsigned. Windows may display "Windows protected your PC" when launching the application. Click **More info** → **Run anyway** if you trust the downloaded release.
+
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/soundboard.png" width="49%" alt="YTPMic Soundboard">
+  <img src="docs/screenshots/about.png" width="49%" alt="YTPMic About">
 </p>
 
-## Где настройки
+## Configuration
 
-`%APPDATA%\YTP Mic\settings.json`: устройства, клавиши, эффекты, звуки, плейлисты и сейвы. Испорченный файл не удаляется, а переименовывается в `settings.broken.json`.
+All settings are stored in:
 
-## Сборка из исходников
+`%APPDATA%\YTP Mic\settings.json`
 
-Нужен [Rust](https://rustup.rs) (stable).
+The configuration includes:
 
-**Windows (MSYS2/MinGW, со значком в exe):**
+- Audio devices
+- Key bindings
+- Effect settings
+- Soundboard sounds and playlists
+- Saved presets
+
+**Corrupted configuration recovery:** If the settings file becomes corrupted, YTPMic automatically renames it to `settings.broken.json` instead of deleting it.
+
+## Building from Source
+
+### Requirements
+
+- [Rust](https://rustup.rs) (stable)
+- Windows or Linux with MinGW-w64 for GNU cross-compilation
+
+### Windows (MSYS2 / MinGW)
+
+Build the release version with the application icon embedded:
 
 ```sh
 rustup target add x86_64-pc-windows-gnu
 cargo build --release --target x86_64-pc-windows-gnu
 ```
 
-**Linux → Windows (кросс-сборка):**
+### Linux → Windows (Cross-compilation)
+
+Install MinGW-w64 and build the Windows executable:
 
 ```sh
 sudo apt install mingw-w64
@@ -72,29 +99,53 @@ rustup target add x86_64-pc-windows-gnu
 cargo build --release --target x86_64-pc-windows-gnu
 ```
 
-Готовый файл: `target/x86_64-pc-windows-gnu/release/ytp_mic.exe`. Значок и сведения о программе вшивает `build.rs` через `windres`. С тулчейном MSVC программа тоже собирается, но без значка.
+### Build Output
 
-Тесты: `cargo test --release`.
+The compiled executable will be located at:
 
-## Как устроено
+```text
+target/x86_64-pc-windows-gnu/release/ytp_mic.exe
+```
 
-- Интерфейс: [egui / eframe](https://github.com/emilk/egui) (OpenGL), 3D-логотип на своём шейдере.
-- Звук: Windows MME (`waveIn` / `waveOut`), как в Discord и OBS. Эффекты — свой DSP на Rust.
-- Звуки саундборда декодирует [Symphonia](https://github.com/pdeljanov/Symphonia).
-- Глобальные клавиши: опрос `GetAsyncKeyState`, без хуков клавиатуры.
+The application icon and version information are embedded by `build.rs` using `windres`.
 
-| Папка | Что внутри |
+**MSVC Support:** The project can also be built using the MSVC toolchain, but the resulting executable will not include the application icon.
+
+### Running Tests
+
+```sh
+cargo test --release
+```
+
+## Technical Details
+
+- **GUI:** [egui / eframe](https://github.com/emilk/egui) with OpenGL rendering and a custom-shader 3D logo.
+- **Audio Engine:** Windows MME (`waveIn` / `waveOut`), the same audio API used by applications such as Discord and OBS.
+- **Audio Processing:** Custom real-time DSP implementation written in Rust.
+- **Soundboard Decoder:** [Symphonia](https://github.com/pdeljanov/Symphonia) for audio file decoding.
+- **Global Hotkeys:** Uses Windows `GetAsyncKeyState` polling instead of keyboard hooks.
+
+### Project Structure
+
+| File | Description |
 |---|---|
-| `src/dsp.rs` | эффекты, хаос, смеситель саундборда, подбор тональности |
-| `src/audio.rs` | устройства MME и звуковой поток |
-| `src/ui.rs` | окно и вкладки |
-| `src/keys.rs` | глобальные клавиши и назначение клавиш |
-| `src/lang.rs` | 9 языков |
-| `src/logo3d.rs` | 3D-логотип во вкладке «О программе» |
-| `src/settings.rs` | сохранение настроек |
+| `src/dsp.rs` | Audio effects, Chaos mode, soundboard mixer, and pitch detection |
+| `src/audio.rs` | Windows MME audio devices and audio streaming |
+| `src/ui.rs` | Main application window and UI tabs |
+| `src/keys.rs` | Global hotkeys and key binding management |
+| `src/lang.rs` | Localization for 9 languages |
+| `src/logo3d.rs` | 3D logo displayed in the About tab |
+| `src/settings.rs` | Configuration management and settings persistence |
 
-## Авторы
+## Credits
 
-**txmui**: [GitHub](https://github.com/txmu1) · [Telegram](https://t.me/TamuiSokolov) · [Discord](https://discord.com/users/897960977553825852)
+**Created by txmui**
 
-Шрифты Fira Sans — SIL Open Font License 1.1. Лицензии библиотек — в `THIRD_PARTY_LICENSES.txt`.
+- [GitHub](https://github.com/txmu1)
+- [Telegram](https://t.me/TamuiSokolov)
+- [Discord](https://discord.com/users/897960977553825852)
+
+### Licenses
+
+- **Fira Sans:** SIL Open Font License 1.1.
+- **Third-party dependencies:** See `THIRD_PARTY_LICENSES.txt` for individual library licenses.
