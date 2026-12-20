@@ -1,0 +1,28 @@
+// Icon and version info for the exe (Explorer, taskbar, Task Manager).
+1 ICON "ytpmic.ico"
+
+1 VERSIONINFO
+FILEVERSION 0,8,4,0
+PRODUCTVERSION 0,8,4,0
+FILEOS 0x40004
+FILETYPE 0x1
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "CompanyName", "txmui"
+      VALUE "FileDescription", "YTPMic"
+      VALUE "FileVersion", "0.8.4"
+      VALUE "InternalName", "YTPMic"
+      VALUE "LegalCopyright", "txmui"
+      VALUE "OriginalFilename", "YTPMic.exe"
+      VALUE "ProductName", "YTPMic"
+      VALUE "ProductVersion", "0.8.4"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END
