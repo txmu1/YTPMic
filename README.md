@@ -10,10 +10,6 @@
 
 [![Version](https://img.shields.io/badge/Windows-v0.8.4-0078D6?logo=windows&logoColor=white)](../../releases/latest)
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D6)
-![Rust](https://img.shields.io/badge/Rust-egui-CE422B?logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/Python-не%20нужен-9A5422)
-![Interface](https://img.shields.io/badge/interface-9%20языков-00A6A6)
-![Status](https://img.shields.io/badge/status-предварительный%20релиз-orange)
 
 **Один `.exe` без установки: держишь клавишу — и эффект звучит в Discord, играх и везде, где выбран микрофон VB-CABLE.**
 
